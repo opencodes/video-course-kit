@@ -1,0 +1,2 @@
+GET /index.html -> 200 OK
+GET /missing.html -> 404 File not found

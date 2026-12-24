@@ -1,0 +1,18 @@
+# Private to each channel: settings, logo, voice and opener stay on your own computer
+channel/*
+!channel/channel.example.json
+!channel/pronunciation.example.json
+!channel/README.md
+# Your own courses. Remove these two lines if you want to keep your courses in your own private repository.
+courses/*
+!courses/.gitkeep
+# Installed tools, voice model and generated files
+.runtime/
+__pycache__/
+build/
+voice/
+sheet.jpg
+*.mp4
+*.wav
+*.srt
+.env
