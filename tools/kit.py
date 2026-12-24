@@ -1,5 +1,6 @@
 """One command for every step. Run it from the kit folder.
 
+  python tools/kit.py start FOLDER                    copy the kit into a new folder, when it is installed as a plugin
   python tools/kit.py doctor                          what is installed and what is missing
   python tools/kit.py setup                           install the voice and voice-check tools (about 9 GB)
   python tools/kit.py voice-options "DESCRIPTION"     make 3 generated voices to choose from
@@ -80,6 +81,29 @@ def doctor():
     sys.exit(0 if ok else 1)
 
 
+def start(folder):
+    """Copy the kit into a new folder, without overwriting anything there."""
+    folder = folder.resolve()
+    if folder == KIT or KIT in folder.parents:
+        sys.exit("Choose a folder outside the kit itself.")
+    parts = [".claude/skills", "channel/README.md", "channel/channel.example.json", "channel/pronunciation.example.json",
+             "courses/.gitkeep", "example", "tools", ".gitattributes", ".gitignore", "README.md", "STYLE.md"]
+    copied = kept = 0
+    for part in parts:
+        source = KIT / part
+        for file in sorted(source.rglob("*")) if source.is_dir() else [source]:
+            if not file.is_file() or "__pycache__" in file.parts:
+                continue
+            target = folder / file.relative_to(KIT)
+            if target.exists():
+                kept += 1
+                continue
+            target.parent.mkdir(parents=True, exist_ok=True)
+            shutil.copyfile(file, target)
+            copied += 1
+    print(f"The kit is in {folder}: {copied} files copied, {kept} already there and not changed.")
+
+
 def setup():
     if shutil.disk_usage(KIT).free < 15 * 10**9:
         sys.exit("At least 15 GB of free disk space is needed.")
@@ -129,6 +153,8 @@ def main():
     command, *args = sys.argv[1:] or ["help"]
     if command == "doctor":
         doctor()
+    elif command == "start" and len(args) == 1:
+        start(Path(args[0]))
     elif command == "setup":
         setup()
     elif command == "voice-options":

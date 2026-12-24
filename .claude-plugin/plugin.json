@@ -1,0 +1,11 @@
+{
+  "name": "video-course-kit",
+  "displayName": "Video Course Kit",
+  "version": "1.0.0",
+  "description": "Make a complete video course for your own YouTube channel: research, plan, scripts, narration, diagrams, finished videos, thumbnails and upload texts.",
+  "author": { "name": "opencodes", "url": "https://github.com/opencodes" },
+  "homepage": "https://github.com/opencodes/video-course-kit",
+  "repository": "https://github.com/opencodes/video-course-kit",
+  "keywords": ["youtube", "video", "course", "teaching", "narration"],
+  "skills": ["./.claude/skills/"]
+}

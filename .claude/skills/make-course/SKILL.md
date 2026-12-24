@@ -7,7 +7,15 @@ description: Create a complete video course for the user's own YouTube channel, 
 
 Create a complete video course for my YouTube channel, from research to finished videos. "I" and "my" mean the user; "you" means Claude.
 
-## First: is a course already started?
+## First: is the kit in this folder?
+
+If `tools/kit.py` exists in the current folder, go to the next section. If not, the kit was installed as a plugin and this folder has no copy of it yet. Ask me which folder to use for my channel and my courses (usual: `video-course-kit` in the current folder), then run:
+
+`python "${CLAUDE_PLUGIN_ROOT}/tools/kit.py" start "FOLDER"`
+
+It copies the tools and examples and never overwrites a file that is already there. Do all further work inside that folder: every path below starts there.
+
+## Then: is a course already started?
 
 If `courses/*/progress.md` exists, show me those courses with their state and ask whether to continue one or start a new one. To continue, read its `choices.md` and `progress.md` and go on from the first unfinished step.
 

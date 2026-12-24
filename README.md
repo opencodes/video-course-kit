@@ -12,9 +12,18 @@ Make a complete video course for your own YouTube channel with Claude Code: rese
 
 ## Start
 
-1. Clone this repository and open its folder in Claude Code.
-2. Type `/make-course`.
-3. Answer the questions. The first time, Claude also asks about your channel: name, links, logo and voice.
+**As a plugin.** Type these in Claude Code:
+
+```
+/plugin marketplace add opencodes/video-course-kit
+/plugin install video-course-kit@opencodes-video-course-kit
+```
+
+Then type `/video-course-kit:make-course` in any folder. Claude copies the kit into a folder you choose, because your channel and courses are kept there.
+
+**Without the plugin.** Clone this repository, open its folder in Claude Code and type `/make-course`.
+
+Then answer the questions. The first time, Claude also asks about your channel: name, links, logo and voice.
 
 Say "usual" to take the suggested answer, or "usual for the rest". To continue a course another day, open the same folder and say "continue the course".
 
