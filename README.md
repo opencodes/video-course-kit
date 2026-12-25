@@ -51,3 +51,7 @@ python tools/kit.py doctor
 - Claude never types your passwords. You sign in to YouTube yourself.
 - Nothing is made public until you say "publish", unless you choose otherwise.
 - The voice is [VoxCPM2](https://huggingface.co/openbmb/VoxCPM2) (Apache 2.0). The fonts are Montserrat, Poppins and Red Hat Mono (SIL Open Font License, see `tools/fonts/FONTS.md`).
+
+## License
+
+The kit is under the MIT License, see `LICENSE`. The fonts in `tools/fonts/` keep their own license, the SIL Open Font License 1.1.

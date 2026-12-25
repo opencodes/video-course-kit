@@ -87,7 +87,7 @@ def start(folder):
     if folder == KIT or KIT in folder.parents:
         sys.exit("Choose a folder outside the kit itself.")
     parts = [".claude/skills", "channel/README.md", "channel/channel.example.json", "channel/pronunciation.example.json",
-             "courses/.gitkeep", "example", "tools", ".gitattributes", ".gitignore", "README.md", "STYLE.md"]
+             "courses/.gitkeep", "example", "tools", ".gitattributes", ".gitignore", "LICENSE", "README.md", "STYLE.md"]
     copied = kept = 0
     for part in parts:
         source = KIT / part
