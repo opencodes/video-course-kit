@@ -1,6 +1,6 @@
-# Video Course Planner
+# Syllareel
 
-Plan a complete video course with Claude, and get everything you need to record it: a researched outline, a script and a storyboard for each video, and the texts for YouTube.
+Syllareel is a video course planner. Plan a complete course with Claude, and get everything you need to record it: a researched outline, a script and a storyboard for each video, and the texts for YouTube.
 
 The plugin holds one skill, `plan-video-course`. It writes text only. It makes no voice, audio, picture or video, runs no programs and uploads nothing. You record and publish the videos yourself.
 
