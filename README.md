@@ -1,6 +1,6 @@
-# Syllareel
+# Learnatica
 
-Syllareel is a video course planner. Plan a complete course with Claude, and get everything you need to record it: a researched outline, a script and a storyboard for each video, and the texts for YouTube.
+Learnatica is a video course planner. Plan a complete course with Claude, and get everything you need to record it: a researched outline, a script and a storyboard for each video, and the texts for YouTube.
 
 The plugin holds one skill, `plan-video-course`. It writes text only. It makes no voice, audio, picture or video, runs no programs and uploads nothing. You record and publish the videos yourself.
 
@@ -32,7 +32,7 @@ The plugin has no server and collects nothing. Claude searches the web for sourc
 
 ## About this repository
 
-The `main` branch holds only Syllareel. The video course kit that was here before is a separate project and is now on the [full-kit branch](https://github.com/opencodes/video-course-kit/tree/full-kit). It is not part of this plugin, and the plugin does not use it.
+The `main` branch holds only Learnatica. The video course kit that was here before is a separate project and is now on the [full-kit branch](https://github.com/opencodes/video-course-kit/tree/full-kit). It is not part of this plugin, and the plugin does not use it.
 
 ## License
 
