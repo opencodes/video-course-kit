@@ -1,0 +1,11 @@
+{
+  "name": "video-course-planner",
+  "displayName": "Video Course Planner",
+  "version": "1.0.0",
+  "description": "Plan a video course and write it: researched outline, scripts, storyboards, and titles, descriptions and thumbnail ideas for YouTube. It writes text only and makes no audio or video.",
+  "author": { "name": "opencodes", "url": "https://github.com/opencodes" },
+  "homepage": "https://github.com/opencodes/video-course-kit/tree/main/course-planner",
+  "repository": "https://github.com/opencodes/video-course-kit",
+  "license": "MIT",
+  "keywords": ["youtube", "course", "teaching", "script", "storyboard"]
+}
