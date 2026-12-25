@@ -1,12 +1,11 @@
 {
-  "name": "video-course-kit",
-  "displayName": "Video Course Kit",
-  "version": "1.0.1",
-  "description": "Make a complete video course for your own YouTube channel: research, plan, scripts, narration, diagrams, finished videos, thumbnails and upload texts.",
+  "name": "syllareel",
+  "displayName": "Syllareel",
+  "version": "1.0.0",
+  "description": "Plan a video course and write it: researched outline, scripts, storyboards, and titles, descriptions and thumbnail ideas for YouTube. It writes text only and makes no audio or video.",
   "author": { "name": "opencodes", "url": "https://github.com/opencodes" },
   "homepage": "https://github.com/opencodes/video-course-kit",
   "repository": "https://github.com/opencodes/video-course-kit",
   "license": "MIT",
-  "keywords": ["youtube", "video", "course", "teaching", "narration"],
-  "skills": ["./.claude/skills/"]
+  "keywords": ["youtube", "course", "teaching", "script", "storyboard"]
 }

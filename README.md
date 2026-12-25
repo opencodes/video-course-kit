@@ -1,57 +1,39 @@
-# Video course kit
+# Syllareel
 
-Make a complete video course for your own YouTube channel with Claude Code: research, plan, scripts, narration, diagrams, finished videos, thumbnails and upload texts. Claude asks a few questions, one at a time, and then does the work.
+Syllareel is a video course planner. Plan a complete course with Claude, and get everything you need to record it: a researched outline, a script and a storyboard for each video, and the texts for YouTube.
 
-## What you need
+The plugin holds one skill, `plan-video-course`. It writes text only. It makes no voice, audio, picture or video, runs no programs and uploads nothing. You record and publish the videos yourself.
 
-| | |
-| --- | --- |
-| Computer | Windows, macOS or Linux, with about 15 GB of free disk space |
-| Graphics card | An NVIDIA card with 8 GB of memory or more is best for the voice. Without one the voice is recorded on the processor, which is much slower. |
-| Programs | [Claude Code](https://claude.com/claude-code), [Python](https://www.python.org/downloads/) 3.10 or newer, [Node.js](https://nodejs.org/) 22 or newer, [ffmpeg](https://ffmpeg.org/download.html), and Chrome or Edge |
+## What you get
 
-## Start
+1. **Your choices.** Claude asks up to 13 short questions, one at a time, each with a suggested answer. Say "usual for the rest" to skip ahead.
+2. **An outline.** Chapters and videos in learning order. Each video answers one question. Claude searches for current official sources and lists them, and waits for your yes before it writes scripts.
+3. **One sample script,** so you can correct the style before the rest is written.
+4. **A script and a storyboard for each video,** with a problem, one main picture, a real example, a quiz question and three points to remember.
+5. **YouTube texts:** titles, descriptions, tags, thumbnail ideas, and the playlist text and order.
 
-**As a plugin.** Type these in Claude Code:
+## Examples
 
-```
-/plugin marketplace add opencodes/video-course-kit
-/plugin install video-course-kit@opencodes-video-course-kit
-```
+- "Plan a course of 12 short videos about Git for beginners, in simple English."
+- "Make a video course outline for the CCNA exam, with Hindi scripts and English technical terms."
+- "Write the script and storyboard for video 3 of my course about home budgeting."
+- "Write titles, descriptions and thumbnail ideas for these five videos."
 
-Then type `/video-course-kit:make-course` in any folder. Claude copies the kit into a folder you choose, because your channel and courses are kept there.
+## Your data
 
-**Without the plugin.** Clone this repository, open its folder in Claude Code and type `/make-course`.
+The plugin has no server and collects nothing. Claude searches the web for sources, if web search is available. If Claude can write files where you use it, it saves the plan and the scripts in a folder that you choose. Otherwise they stay in the conversation.
 
-Then answer the questions. The first time, Claude also asks about your channel: name, links, logo and voice.
+## If something goes wrong
 
-Say "usual" to take the suggested answer, or "usual for the rest". To continue a course another day, open the same folder and say "continue the course".
+- **Claude does not ask the questions:** ask for it by name, for example "use the plan-video-course skill".
+- **The sources are old or missing:** switch on web search, or paste the links or text you want Claude to follow.
+- **A long course stops part of the way:** say "continue the course" and name the last finished video.
+- **Anything else:** open an issue at https://github.com/opencodes/video-course-kit/issues
 
-You can check your computer first:
+## About this repository
 
-```
-python tools/kit.py doctor
-```
-
-## Folders
-
-| Folder | What it holds |
-| --- | --- |
-| `.claude/skills/make-course/` | The instructions Claude follows |
-| `channel/` | Your logo, voice and settings. Git ignores them. |
-| `courses/` | Your courses. Git ignores them, see `.gitignore`. |
-| `tools/` | The video tools; `HOWTO.md` explains each step |
-| `STYLE.md` | The illustration style: look, colors, movement and which picture to use |
-| `example/` | A short example lesson, and a gallery of every ready-made drawing |
-
-## Good to know
-
-- The pictures, video and thumbnails were tested on Windows. Installing the voice tools and recording with them (`setup`, `voice-options`, `build`) has not been tested on Windows or macOS yet, so make one short sample first.
-- Use only a generated voice, your own voice, or a voice whose owner said yes. The voice model may not be used for impersonation, fraud or disinformation, and its makers ask you to label AI-made audio. YouTube has a setting for this at upload.
-- Claude never types your passwords. You sign in to YouTube yourself.
-- Nothing is made public until you say "publish", unless you choose otherwise.
-- The voice is [VoxCPM2](https://huggingface.co/openbmb/VoxCPM2) (Apache 2.0). The fonts are Montserrat, Poppins and Red Hat Mono (SIL Open Font License, see `tools/fonts/FONTS.md`).
+The `main` branch holds only Syllareel. The video course kit that was here before is a separate project and is now on the [full-kit branch](https://github.com/opencodes/video-course-kit/tree/full-kit). It is not part of this plugin, and the plugin does not use it.
 
 ## License
 
-The kit is under the MIT License, see `LICENSE`. The fonts in `tools/fonts/` keep their own license, the SIL Open Font License 1.1.
+MIT, see `LICENSE`.

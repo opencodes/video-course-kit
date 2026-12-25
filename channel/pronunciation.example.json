@@ -1,4 +1,0 @@
-{
-  "spoken": [["\\bRESTCONF\\b", "REST conf"], ["\\bnginx\\b", "engine X"]],
-  "shown": [["raise for status", "raise_for_status"]]
-}
