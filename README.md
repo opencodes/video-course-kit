@@ -12,12 +12,21 @@ The plugin holds one skill, `plan-video-course`. It writes text only. It makes n
 4. **A script and a storyboard for each video,** with a problem, one main picture, a real example, a quiz question and three points to remember.
 5. **YouTube texts:** titles, descriptions, tags, thumbnail ideas, and the playlist text and order.
 
-## Examples
+## Example requests
 
 - "Plan a course of 12 short videos about Git for beginners, in simple English."
 - "Make a video course outline for the CCNA exam, with Hindi scripts and English technical terms."
 - "Write the script and storyboard for video 3 of my course about home budgeting."
 - "Write titles, descriptions and thumbnail ideas for these five videos."
+
+## See finished courses
+
+Learnatica is also a free teaching channel. These two courses show what a finished course with an outline, scripts and storyboards can look like. Their voice and videos were made with other tools. This plugin writes the plan and the texts only.
+
+- [Design AI Agents That Work](https://www.youtube.com/playlist?list=PLMxqlcPNRgt8): 32 videos in English, with a [course page](https://learnatica.com/ai-agents/)
+- [CCNA Automation](https://www.youtube.com/playlist?list=PLc5uT0Tw6KMY): 64 videos in Hindi with English technical terms
+
+Learnatica online: [website](https://learnatica.com), [YouTube](https://www.youtube.com/@Learnatica), [LinkedIn](https://www.linkedin.com/company/learnatica/), [Facebook](https://www.facebook.com/learnatica), [Instagram](https://www.instagram.com/learnatica.ai/), [X](https://x.com/learnatica)
 
 ## Your data
 
