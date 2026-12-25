@@ -45,4 +45,4 @@ The `main` branch holds only Learnatica. The video course kit that was here befo
 
 ## License
 
-MIT, see `LICENSE`.
+MIT, see `LICENSE`. The Learnatica name and logo, including `.claude-plugin/icon.png`, are not covered by it.
